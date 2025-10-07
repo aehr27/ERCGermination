@@ -1,0 +1,1142 @@
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:z="http://www.zotero.org/namespaces/export#"
+ xmlns:dcterms="http://purl.org/dc/terms/"
+ xmlns:bib="http://purl.org/net/biblio#"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/"
+ xmlns:link="http://purl.org/rss/1.0/modules/link/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:prism="http://prismstandard.org/namespaces/1.2/basic/"
+ xmlns:vcard="http://nwalsh.com/rdf/vCard#">
+    <bib:Article rdf:about="https://comptes-rendus.academie-sciences.fr/biologies/articles/10.1016/j.crvi.2014.03.001/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1768-3238"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pinna</foaf:surname>
+                        <foaf:givenName>Maria Silvia</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mattana</foaf:surname>
+                        <foaf:givenName>Efisio</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Cañadas</foaf:surname>
+                        <foaf:givenName>Eva Maria</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bacchetta</foaf:surname>
+                        <foaf:givenName>Gianluigi</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dcterms:isReferencedBy rdf:resource="#item_122"/>
+        <link:link rdf:resource="#item_99"/>
+        <dc:subject>Juniperus macrocarpa</dc:subject>
+        <dc:title>Effects of pre-treatments and temperature on seed viability and germination of &lt;i&gt;Juniperus macrocarpa&lt;/i&gt; Sm.</dc:title>
+        <dc:date>2014</dc:date>
+        <z:language>fr</z:language>
+        <z:libraryCatalog>comptes-rendus.academie-sciences.fr</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://comptes-rendus.academie-sciences.fr/biologies/articles/10.1016/j.crvi.2014.03.001/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 14:03:17</dcterms:dateSubmitted>
+        <bib:pages>338-344</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1768-3238">
+        <prism:volume>337</prism:volume>
+        <dc:title>Comptes Rendus. Biologies</dc:title>
+        <dc:identifier>DOI 10.1016/j.crvi.2014.03.001</dc:identifier>
+        <prism:number>5</prism:number>
+        <dc:identifier>ISSN 1768-3238</dc:identifier>
+    </bib:Journal>
+    <bib:Memo rdf:about="#item_122">
+        <rdf:value>&lt;div data-schema-version=&quot;9&quot;&gt;&lt;ul&gt;
+&lt;li&gt;
+all treatments decreased seed viability
+&lt;/li&gt;
+&lt;li&gt;
+region too different?
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;</rdf:value>
+    </bib:Memo>
+    <z:Attachment rdf:about="#item_99">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/99/Pinna et al. - 2014 - Effects of pre-treatments and temperature on seed viability and germination of Juniperus macrocar.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://comptes-rendus.academie-sciences.fr/biologies/item/10.1016/j.crvi.2014.03.001.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 14:03:23</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="http://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-article-8d989fbb-baf9-4ae7-b402-bf077a7d11c5">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1641-1307"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tylkowski</foaf:surname>
+                        <foaf:givenName>T.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dcterms:isReferencedBy rdf:resource="#item_143"/>
+        <link:link rdf:resource="#item_101"/>
+        <dc:title>Improving seed germination and seedling emergence in the Juniperus communis</dc:title>
+        <dc:date>2009</dc:date>
+        <z:language>EN</z:language>
+        <z:libraryCatalog>yadda.icm.edu.pl</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-article-8d989fbb-baf9-4ae7-b402-bf077a7d11c5</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 14:04:26</dcterms:dateSubmitted>
+        <dc:description>Publisher: -</dc:description>
+        <bib:pages>47-53</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1641-1307">
+        <prism:volume>61</prism:volume>
+        <dc:title>Dendrobiology</dc:title>
+        <dc:identifier>ISSN 1641-1307</dc:identifier>
+    </bib:Journal>
+    <bib:Memo rdf:about="#item_143">
+        <rdf:value>&lt;div data-schema-version=&quot;9&quot;&gt;&lt;p&gt;dried seeds at varying times throughout stratification?&lt;/p&gt;
+&lt;/div&gt;</rdf:value>
+    </bib:Memo>
+    <z:Attachment rdf:about="#item_101">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/101/Tylkowski - 2009 - Improving seed germination and seedling emergence in the Juniperus communis.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://yadda.icm.edu.pl/agro/element/bwmeta1.element.agro-article-8d989fbb-baf9-4ae7-b402-bf077a7d11c5/c/61_47_53.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 14:04:29</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_102">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>35</prism:volume>
+                <dc:title>Seed Science and Technology</dc:title>
+                <dc:identifier>DOI 10.15258/sst.2007.35.3.25</dc:identifier>
+                <prism:number>3</prism:number>
+                <dcterms:alternative>Seed Science and Technology</dcterms:alternative>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tilki</foaf:surname>
+                        <foaf:givenName>F.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Preliminary results on the effects of various pre-treatments on seed germination of Juniperus oxycedrus L.</dc:title>
+        <dcterms:abstract>Seeds of Juniperus oxycedrus L. have seed-coat and embryo dormancy hampering complete, rapid and uniform germination. Twenty treatments including stratification and scarification were conducted to overcome seed dormancy. Germination percentages (GP) of the seeds with 20 pre-treatments
+varied from 1.5 to 84.0%. All treatments also increased germination rate (PV) significantly. Warm stratification (1-2 months) followed by cold stratification (2 months), seed scarification treatments consisting of citric acid (5,000 ppm) or hydrogen peroxide (1 h) followed by warm stratification
+(1 month) and cold stratification (1 month), or mechanical scarification followed by soaking in citric acid (5,000 ppm for 10 days) and cold stratification (1 month) resulted in the highest germination percentages (GP&gt;75%). These results provide means to enhance seed germination and may
+help for propagation of this species.</dcterms:abstract>
+        <dc:date>2007-10-01</dc:date>
+        <z:libraryCatalog>IngentaConnect</z:libraryCatalog>
+        <bib:pages>765-770</bib:pages>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.jstor.org/stable/23433505">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1096-0724"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Barbour</foaf:surname>
+                        <foaf:givenName>Jill R.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Carvalho</foaf:surname>
+                        <foaf:givenName>Jo�o P. F.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dcterms:isReferencedBy rdf:resource="#item_149"/>
+        <link:link rdf:resource="#item_104"/>
+        <dc:title>Response of Rocky Mountain Juniper (Juniperus scopulorum) Seeds to Seed Conditioning and Germination Treatments</dc:title>
+        <dcterms:abstract>Rocky Mountain juniper (Juniperus scopulorum Sarg.) seeds are difficult to germinate in the laboratory and nursery due to multiple dormancies. The response of Rocky Mountain juniper to different seed conditioning and germination treatments were examined. The viability of the original seedlot was increased through seed sizing and weight separation. Following this, 21 germination treatments were tested to determine their effectiveness in promoting germination. Fifteen new germination treatments were evaluated and compared with the six best germination treatments cited in the literature. Seed sizing did not affect seed viability significantly, but weight separation increased viability about 7 to 10% for medium to heavy weight classes. Three germination treatments yielded the highest germination ranging from 45 to 55%. A warm stratification period followed by a cold stratification period produced the best germination; increasing the warm stratification from 8 to 12 and 16 weeks improved germination. The best germination treatment, proposed by Clark Fleege (Manager, USDA Forest Service Bessey Nursery), was a 3 d water soak, followed by 16 weeks warm stratification and then 13 weeks cold stratification. Reducing the warm stratification period by 4 weeks was the second best germination treatment. The third and fourth best germination treatments were Van Haverbeke and Comer's 90 min peroxide soak and a 6 d 10,000 ppm citric acid soak followed by warm and then cold stratification. The study shows that additional seed sizing and weight separation coupled with germination treatments are required to increase germination for Rocky Mountain juniper seeds.</dcterms:abstract>
+        <dc:date>2009</dc:date>
+        <z:libraryCatalog>JSTOR</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://www.jstor.org/stable/23433505</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 14:09:28</dcterms:dateSubmitted>
+        <dc:description>Publisher: [Association of Official Seed Analysts, Society of Commercial Seed Technologists (SCST)]</dc:description>
+        <bib:pages>43-54</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1096-0724">
+        <prism:volume>31</prism:volume>
+        <dc:title>Seed Technology</dc:title>
+        <prism:number>1</prism:number>
+        <dc:identifier>ISSN 1096-0724</dc:identifier>
+    </bib:Journal>
+    <bib:Memo rdf:about="#item_149">
+        <rdf:value>&lt;div data-citation-items=&quot;%5B%7B%22uris%22%3A%5B%22http%3A%2F%2Fzotero.org%2Fusers%2F16733009%2Fitems%2FKY5ZDC82%22%5D%2C%22itemData%22%3A%7B%22id%22%3A%22http%3A%2F%2Fzotero.org%2Fusers%2F16733009%2Fitems%2FKY5ZDC82%22%2C%22type%22%3A%22article-journal%22%2C%22abstract%22%3A%22Rocky%20Mountain%20juniper%20(Juniperus%20scopulorum%20Sarg.)%20seeds%20are%20difficult%20to%20germinate%20in%20the%20laboratory%20and%20nursery%20due%20to%20multiple%20dormancies.%20The%20response%20of%20Rocky%20Mountain%20juniper%20to%20different%20seed%20conditioning%20and%20germination%20treatments%20were%20examined.%20The%20viability%20of%20the%20original%20seedlot%20was%20increased%20through%20seed%20sizing%20and%20weight%20separation.%20Following%20this%2C%2021%20germination%20treatments%20were%20tested%20to%20determine%20their%20effectiveness%20in%20promoting%20germination.%20Fifteen%20new%20germination%20treatments%20were%20evaluated%20and%20compared%20with%20the%20six%20best%20germination%20treatments%20cited%20in%20the%20literature.%20Seed%20sizing%20did%20not%20affect%20seed%20viability%20significantly%2C%20but%20weight%20separation%20increased%20viability%20about%207%20to%2010%25%20for%20medium%20to%20heavy%20weight%20classes.%20Three%20germination%20treatments%20yielded%20the%20highest%20germination%20ranging%20from%2045%20to%2055%25.%20A%20warm%20stratification%20period%20followed%20by%20a%20cold%20stratification%20period%20produced%20the%20best%20germination%3B%20increasing%20the%20warm%20stratification%20from%208%20to%2012%20and%2016%20weeks%20improved%20germination.%20The%20best%20germination%20treatment%2C%20proposed%20by%20Clark%20Fleege%20(Manager%2C%20USDA%20Forest%20Service%20Bessey%20Nursery)%2C%20was%20a%203%20d%20water%20soak%2C%20followed%20by%2016%20weeks%20warm%20stratification%20and%20then%2013%20weeks%20cold%20stratification.%20Reducing%20the%20warm%20stratification%20period%20by%204%20weeks%20was%20the%20second%20best%20germination%20treatment.%20The%20third%20and%20fourth%20best%20germination%20treatments%20were%20Van%20Haverbeke%20and%20Comer's%2090%20min%20peroxide%20soak%20and%20a%206%20d%2010%2C000%20ppm%20citric%20acid%20soak%20followed%20by%20warm%20and%20then%20cold%20stratification.%20The%20study%20shows%20that%20additional%20seed%20sizing%20and%20weight%20separation%20coupled%20with%20germination%20treatments%20are%20required%20to%20increase%20germination%20for%20Rocky%20Mountain%20juniper%20seeds.%22%2C%22container-title%22%3A%22Seed%20Technology%22%2C%22ISSN%22%3A%221096-0724%22%2C%22issue%22%3A%221%22%2C%22note%22%3A%22publisher%3A%20%5BAssociation%20of%20Official%20Seed%20Analysts%2C%20Society%20of%20Commercial%20Seed%20Technologists%20(SCST)%5D%22%2C%22page%22%3A%2243-54%22%2C%22source%22%3A%22JSTOR%22%2C%22title%22%3A%22Response%20of%20Rocky%20Mountain%20Juniper%20(Juniperus%20scopulorum)%20Seeds%20to%20Seed%20Conditioning%20and%20Germination%20Treatments%22%2C%22URL%22%3A%22https%3A%2F%2Fwww.jstor.org%2Fstable%2F23433505%22%2C%22volume%22%3A%2231%22%2C%22author%22%3A%5B%7B%22family%22%3A%22Barbour%22%2C%22given%22%3A%22Jill%20R.%22%7D%2C%7B%22family%22%3A%22Carvalho%22%2C%22given%22%3A%22Jo%EF%BF%BDo%20P.%20F.%22%7D%5D%2C%22accessed%22%3A%7B%22date-parts%22%3A%5B%5B%222025%22%2C7%2C15%5D%5D%7D%2C%22issued%22%3A%7B%22date-parts%22%3A%5B%5B%222009%22%5D%5D%7D%7D%7D%5D&quot; data-schema-version=&quot;9&quot;&gt;&lt;p&gt;continued project from RMRS&lt;/p&gt;
+&lt;p&gt;“&lt;span class=&quot;highlight&quot; data-annotation=&quot;%7B%22attachmentURI%22%3A%22http%3A%2F%2Fzotero.org%2Fusers%2F16733009%2Fitems%2FRPMBDDYE%22%2C%22pageLabel%22%3A%2252%22%2C%22position%22%3A%7B%22pageIndex%22%3A10%2C%22rects%22%3A%5B%5B205.99037899999996%2C259.91765625%2C468.297145%2C267.9206%5D%2C%5B75.269355%2C248.15765625%2C474.06499799999995%2C256.1606%5D%2C%5B75.11978025%2C237.6826171875%2C470.8689254750001%2C245.40253%5D%2C%5B75.7259805%2C223.794609375%2C469.05845535000014%2C232.20746%5D%2C%5B75.323676%2C212.263125%2C468.0579312%2C219.91472%5D%2C%5B75.65135775%2C200.2133203125%2C472.62187140000026%2C208.03083%5D%2C%5B75.269355%2C187.91765625%2C472.6552130000002%2C195.92059999999998%5D%2C%5B75.17135775000001%2C175.9733203125%2C470.30924347500013%2C183.79083%5D%2C%5B75.269355%2C163.91765625%2C468.9247049999999%2C171.92059999999998%5D%2C%5B75.9116595%2C152.649140625%2C464.86417305000003%2C161.41334%5D%2C%5B75.269355%2C140.39765625%2C380.5528745%2C148.4006%5D%5D%7D%2C%22citationItem%22%3A%7B%22uris%22%3A%5B%22http%3A%2F%2Fzotero.org%2Fusers%2F16733009%2Fitems%2FKY5ZDC82%22%5D%2C%22locator%22%3A%2252%22%7D%7D&quot;&gt;“inated. The best treatments had a warm stratific period followed by a cold stratification period. An increase of the warm p within the three best treatments, from 8 to 12 and 16 weeks, led to an incr seed germination. Van Haverbeke and Comer (1985) recommended trea with a citric acid soak; this was the fourth best treatment in the study. Tre 19, with 16 weeks warm stratification, followed by 13 weeks cold stratifica which was proposed by Bessey Nursery's manager, Clark Fleege, had the b germination of all treatments. Treatment 15, with 3% H202 soak, was simil the Van Haverbeke and Comer (1985) study, except they used 30% H202; t best H202 treatment (13 min H20 soak, 30 min H202 soak, 8 weeks stratification, 12 weeks cold stratification) yielded a 79%”&lt;/span&gt; &lt;span class=&quot;citation&quot; data-citation=&quot;%7B%22citationItems%22%3A%5B%7B%22uris%22%3A%5B%22http%3A%2F%2Fzotero.org%2Fusers%2F16733009%2Fitems%2FKY5ZDC82%22%5D%2C%22locator%22%3A%2252%22%7D%5D%2C%22properties%22%3A%7B%7D%7D&quot;&gt;(&lt;span class=&quot;citation-item&quot;&gt;Barbour and Carvalho, 2009, p. 52&lt;/span&gt;)&lt;/span&gt;”&lt;/p&gt;
+&lt;/div&gt;</rdf:value>
+    </bib:Memo>
+    <z:Attachment rdf:about="#item_104">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/104/Barbour and Carvalho - 2009 - Response of Rocky Mountain Juniper (Juniperus scopulorum) Seeds to Seed Conditioning and Germination.pdf"/>
+        <dc:title>JSTOR Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.jstor.org/stable/pdfplus/10.2307/23433505.pdf?acceptTC=true</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 14:09:29</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://onlinelibrary.wiley.com/doi/abs/10.1111/plb.13152">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1438-8677"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Flanigan</foaf:surname>
+                        <foaf:givenName>N. P.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bandara</foaf:surname>
+                        <foaf:givenName>R.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wang</foaf:surname>
+                        <foaf:givenName>F.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Jastrzębowski</foaf:surname>
+                        <foaf:givenName>S.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hidayati</foaf:surname>
+                        <foaf:givenName>S. N.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Walck</foaf:surname>
+                        <foaf:givenName>J. L.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dcterms:isReferencedBy rdf:resource="#item_136"/>
+        <link:link rdf:resource="#item_106"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Climate change</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>cold stratification</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>germination</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>warm spells</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>winter warming</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Germination responses to winter warm spells and warming vary widely among woody plants in a temperate forest</dc:title>
+        <dcterms:abstract>Winter underpins key ecological processes, such as dormancy loss and seedling emergence. Enhanced warm spells, together with warming are occurring and will continue in the future. The consequences of these climate phenomena on germination were investigated among co-occurring woody plants, whose seeds are bird-dispersed in autumn and require cold stratification for spring emergence. Seeds from nine common southeastern USA plants were collected in autumn. We verified that seeds of the study species required cold stratification for dormancy loss. We then examined the following aspects in the laboratory or field: effect of warm spells during cold stratification on germination, effect of a warm spell during winter on seed survival and germination phenology, and effect of warming from autumn dispersal through winter dormancy loss on timing of germination. While no consistent effects of warm spells were found in the laboratory on quantity of germination, warm spells advanced spring field germination for several species. Some species germinated during cold stratification and during warm spells, especially extreme spells, in the laboratory. In the field, about half of Lonicera maackii seedlings that emerged with a warm spell died by late winter. With warming from autumn through spring, laboratory germination shifted from spring to predominately autumn for some species. With precocious germination during warm spells or germination phenology shifts, two scenarios are possible. Seedlings may die during winter, reducing the size of the soil seed bank and number of emergents, or they would survive in warmer winters, which would give them a competitive advantage over spring-emerging seedlings.</dcterms:abstract>
+        <dc:date>2020</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>Wiley Online Library</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://onlinelibrary.wiley.com/doi/abs/10.1111/plb.13152</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 14:12:33</dcterms:dateSubmitted>
+        <dc:rights>© 2020 German Society for Plant Sciences and The Royal Botanical Society of the Netherlands</dc:rights>
+        <dc:description>_eprint: https://onlinelibrary.wiley.com/doi/pdf/10.1111/plb.13152</dc:description>
+        <bib:pages>1052-1061</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1438-8677">
+        <prism:volume>22</prism:volume>
+        <dc:title>Plant Biology</dc:title>
+        <dc:identifier>DOI 10.1111/plb.13152</dc:identifier>
+        <prism:number>6</prism:number>
+        <dc:identifier>ISSN 1438-8677</dc:identifier>
+    </bib:Journal>
+    <bib:Memo rdf:about="#item_136">
+        <rdf:value>&lt;div data-schema-version=&quot;9&quot;&gt;&lt;p&gt;Cold Strat worked best&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+60-100% germination with prolonged time
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;</rdf:value>
+    </bib:Memo>
+    <z:Attachment rdf:about="#item_106">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/106/Flanigan et al. - 2020 - Germination responses to winter warm spells and warming vary widely among woody plants in a temperat.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/plb.13152</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 14:12:33</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Thesis rdf:about="https://www.proquest.com/docview/603211725/abstract/ABF22FF7BBCD406APQ/1">
+        <z:itemType>thesis</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>United States -- Oklahoma</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+                <foaf:name>Oklahoma State University</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tauer</foaf:surname>
+                        <foaf:givenName>Pamela Kay</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_108"/>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Biological sciences</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Forestry</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Juniperus</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Nursery methods</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Seed handling</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Seed stratification</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Strategies for successful germination of Rocky Mountain juniper (Juniperus scopulorum sarg.) in an Oklahoma nursery</dc:title>
+        <dcterms:abstract>Scope and Method of Study. Low and inconsistent germination of Juniperus scopulorum in nurseries limits successful production of this species. The objectives of this study were to determine suitable pregermination protocols that would help to germinate and establish J. scopulorum at the state nursery (OFRC) so it could be grown as an alternative windrow species in the state of Oklahoma. In the first year of the study, one seed source of J. scopulorum was used with seven stratification treatments applied. Stratified seeds were planted in the nursery at two depths in both December and March. In April and July, the seedlings were counted to determine which stratification treatment produced the most germinants. Germination tests and ‘in stratification’ counts were also conducted. In the second year of the study, the best stratification treatments were applied to six seed sources of J. scopulorum to determine seed source variability in germination success.
+Findings and Conclusions. 13 weeks of warm stratification and 13 weeks of cold stratification (13W/13C) and 13 weeks of cold stratification (13C) treatments were the best treatments from year one of the study with greater overall success with the December planting than the March planting. Planting depth did not affect seedling production. The 13W/13C treatment was by far the best treatment on all six seed sources used in year two of the study. The Wasta, SD seed source of J. scopulorum had the highest germination rate.</dcterms:abstract>
+        <dc:date>2010</dc:date>
+        <z:language>English</z:language>
+        <z:libraryCatalog>ProQuest</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.proquest.com/docview/603211725/abstract/ABF22FF7BBCD406APQ/1</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 14:15:10</dcterms:dateSubmitted>
+        <dc:rights>Database copyright ProQuest LLC; ProQuest does not claim copyright in the individual underlying works.</dc:rights>
+        <dc:description>ISBN: 9781124052755</dc:description>
+        <z:numPages>81</z:numPages>
+        <z:type>M.S.</z:type>
+    </bib:Thesis>
+    <z:Attachment rdf:about="#item_108">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/108/Tauer - 2010 - Strategies for successful germination of Rocky Mountain juniper (Juniperus scopulorum sarg.) in an O.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://media.proquest.com/media/hms/ORIG/2/knbCK?cit%3Aauth=Tauer%2C+Pamela+Kay&amp;cit%3Atitle=Strategies+for+successful+germination+of+Rocky+Mountain+juniper+...&amp;cit%3Apub=ProQuest+Dissertations+and+Theses&amp;cit%3Avol=&amp;cit%3Aiss=&amp;cit%3Apg=&amp;cit%3Adate=2010&amp;ic=true&amp;cit%3Aprod=ProQuest&amp;_a=ChgyMDI1MDcxNTE0MTMzNDA4Njo3MzM2OTgSBjEwMjU1MRoKT05FX1NFQVJDSCIOMTMxLjEyMy4yMjguMzkqBTE4NzUwMgk2MDMyMTE3MjU6DURvY3VtZW50SW1hZ2VCATBSBk9ubGluZVoCRlRiA1BGVGoAcgB6AIIBJVAtMTAxMDI2OC0xMTgzNS1DVVNUT01FUi1udWxsLTcwOTY3NDKSAQZPbmxpbmXKAVBNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNDAuMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNDAuMNIBFkRpc3NlcnRhdGlvbnMgJiBUaGVzZXOaAgdQcmVQYWlkqgIrT1M6RU1TLU1lZGlhTGlua3NTZXJ2aWNlLWdldE1lZGlhVXJsRm9ySXRlbcoCE0Rpc3NlcnRhdGlvbi9UaGVzaXPSAgFZ8gIA%2BgIBToIDA1dlYooDHENJRDoyMDI1MDcxNTE0MTMzNDA4Njo4NTM0NzE%3D&amp;_s=W9A2mFkQOR7DQ%2FW8ipJFvh1QRfQ%3D</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 14:15:13</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_110">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>El-Juhany</foaf:surname>
+                        <foaf:givenName>Loutfy I</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Aref</foaf:surname>
+                        <foaf:givenName>Ibrahim M</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Al-Ghamdi</foaf:surname>
+                        <foaf:givenName>Maawiah A</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dcterms:isReferencedBy rdf:resource="#item_120"/>
+        <link:link rdf:resource="#item_109"/>
+        <dc:subject>Juniperus procera</dc:subject>
+        <dc:title>Effects of Different Pretreatments on Seed Germination and Early Establishment of the Seedlings of Juniperus procera Trees</dc:title>
+        <dcterms:abstract>The present investigation was carried out to study the necessity of artificial regeneration for Juniperus procera through applying a number of pretreatments to simulate the germination of seeds and early establishment of their seedlings. The results showed that the untreated, scarified and cold-stratified seeds had germination percentages were greater than those in the other pretreatments. Most juniper seedlings which produced from untreated and treated seeds and transferred to pots emerged their primary leaves from the first week to week 5, from which needles started to develop. By the end of the experiment the proportion of the needles ranged from 19.5% on the seedlings that were produced by seeds extracted from stratified cones to 100% on those that were soaked for 5 minutes in acid. The seedlings grown from the untreated and treated seeds had average heights were significantly different and can be ordered as follows: cold stratification, soaked in acid for 5 and 10 minuets, scarified, soaked in acid for 20 minuets, untreated, soaked in water and cold stratified cones; respectively. Survival percentage of the germinated juniper seedlings in Petri dishes was 37%, while it was 83% for those grown in the greenhouse. Accordingly, we recommend sowing the seeds of Juniperus procera after extraction from cones without any pretreatment.</dcterms:abstract>
+        <dc:date>2009</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+    </bib:Article>
+    <bib:Memo rdf:about="#item_120">
+        <rdf:value>&lt;div data-schema-version=&quot;9&quot;&gt;&lt;p&gt;&lt;img alt=&quot;&quot; data-attachment-key=&quot;KZG4CWM3&quot; width=&quot;661&quot; height=&quot;238&quot;&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+Greatest germination was found in scarification (sand paper), cold stratification, and without treatment
+&lt;/li&gt;
+&lt;li&gt;
+Fresh cones collected, seeds removed from cones, no other pre-pre treatments
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;10 week period, all in petri dishes over wetted filter paper kept moist by distilled water, room temperature (24C)&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;</rdf:value>
+    </bib:Memo>
+    <z:Attachment rdf:about="#item_109">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/109/El-Juhany et al. - 2009 - Effects of Different Pretreatments on Seed Germination and Early Establishment of the Seedlings of J.pdf"/>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://d1wqtxts1xzle7.cloudfront.net/30429122/9-libre.pdf?1390888046=&amp;response-content-disposition=inline%3B+filename%3DEffects_of_Different_Pretreatments_on_Se.pdf&amp;Expires=1752592657&amp;Signature=QGqdAgvJbfuSGBzGFQegRMPwbeLrMyccvDfq1Psxyq3WwfUzuwLqYNBhMH8bARLKVyi5NhzJKgGRxrS9uPrug~N-UjAkUEzuRXj8hJprIGntvt7eSbCjLWfWewCBXGINM-zo~zXaoRZLmW8kAWBY9mEiAsoit2mmvU6GRPDp113-5TjcHPsjjyQTZVzWMyFZLekf9qex1C1AN85tkWbHYJyhQbayWVZkZ6M1v4V80UqptdoFhnRWKf-EYZ8-vwebMvLKwk34HwULQTMOkMKTxL~8TvEQNN7L1NJQUR4kOmqGNLMan9iWm8-hhWPikSQfQuENj9TABYxUNVl5J98szw__&amp;Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 14:17:55</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="#item_113">
+        <z:itemType>book</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Rocky Mountain Research Station</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <dcterms:isReferencedBy rdf:resource="#item_117"/>
+        <link:link rdf:resource="#item_114"/>
+        <dc:subject>juniperus scopulorum</dc:subject>
+        <dc:title>Proceedings RMRS.</dc:title>
+        <dc:date>1998</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>Google Books</z:libraryCatalog>
+        <z:numPages>424</z:numPages>
+    </bib:Book>
+    <bib:Memo rdf:about="#item_117">
+        <rdf:value>&lt;div data-schema-version=&quot;9&quot;&gt;&lt;p&gt;Search “germination” - pg. 59&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+separated seeds by weight prior to treatment. All seeds were in the “heavy” class
+&lt;/li&gt;
+&lt;li&gt;
+All seeds were aerated prior to treatment
+&lt;/li&gt;
+&lt;li&gt;
+completed ~20 trials, 5 were best
+&lt;/li&gt;
+&lt;li&gt;
+Max germination was ~55%
+&lt;/li&gt;
+&lt;li&gt;
+treatment 17 had crazy germonation but wasnt counted
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;&quot; data-attachment-key=&quot;4XFS5SL7&quot; width=&quot;457&quot; height=&quot;146&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;&quot; data-attachment-key=&quot;EAKINFG6&quot; width=&quot;738&quot; height=&quot;281&quot;&gt;&lt;/p&gt;
+&lt;/div&gt;</rdf:value>
+    </bib:Memo>
+    <z:Attachment rdf:about="#item_114">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Google Books Link</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://books.google.com/books?id=-pkmAQAAMAAJ</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 14:19:59</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="#item_115">
+        <z:itemType>book</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>U.S. Department of Agriculture, Forest Service, Rocky Mountain Forest and Range Experiment Station</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Haverbeke</foaf:surname>
+                        <foaf:givenName>David F. Van</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dcterms:isReferencedBy rdf:resource="#item_124"/>
+        <link:link rdf:resource="#item_116"/>
+        <dc:subject>Juniperus virginia</dc:subject>
+        <dc:title>Effects of Treatment and Seed Source on Germination of Eastern Redcedar Seed</dc:title>
+        <dcterms:abstract>Germination of eastern redcedar (Juniperus virginiana L.) seeds was best with a 96-hour soak in citric acid (10,000 ppm), with 6 weeks of moist-warm (24oC) stratification, and 10 weeks of moist-cold (5oC) stratification. Geographic seed sources responded differently to treatment. Use of fresh seeds could reduce the time in moist-warm stratification, would improve germination, and would reduce interaction between seed source and treatment.</dcterms:abstract>
+        <dc:date>1985</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>Google Books</z:libraryCatalog>
+        <dc:description>Google-Books-ID: kJqRBFJeDQMC</dc:description>
+        <z:numPages>12</z:numPages>
+    </bib:Book>
+    <bib:Memo rdf:about="#item_124">
+        <rdf:value>&lt;div data-schema-version=&quot;9&quot;&gt;&lt;p&gt;Citric acid soak, moist-warm + moist-cold strat. &lt;/p&gt;
+&lt;p&gt;“Germination of eastern redcedar (Juniperus virginiana L.) seeds was best with a 96-hour soak in citric acid (10,000 ppm), with 6 weeks of moist-warm (24oC) stratification, and 10 weeks of moist-cold (5oC) stratification. Geographic seed sources responded differently to treatment. Use of fresh seeds could reduce the time in moist-warm stratification, would improve germination, and would reduce interaction between seed source and treatment.&lt;/p&gt;
+&lt;/div&gt;</rdf:value>
+    </bib:Memo>
+    <z:Attachment rdf:about="#item_116">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Google Books Link</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://books.google.com/books?id=kJqRBFJeDQMC</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 14:24:17</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Memo rdf:about="#item_123">
+        <z:itemType>note</z:itemType>
+        <rdf:value>&lt;div data-schema-version=&quot;9&quot;&gt;&lt;p&gt;Reddit Threads&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;They really like sandpaper &lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;</rdf:value>
+    </bib:Memo>
+    <bib:Document rdf:about="https://growitbuildit.com/eastern-red-cedar-seed-germination/">
+        <z:itemType>blogPost</z:itemType>
+        <dcterms:isPartOf>
+           <z:Blog><dc:title>Growit Buildit</dc:title></z:Blog>
+        </dcterms:isPartOf>
+        <dcterms:isReferencedBy rdf:resource="#item_157"/>
+        <link:link rdf:resource="#item_151"/>
+        <dc:title>A guide to starting Red Cedar from seed, with actual results</dc:title>
+        <dcterms:abstract>A beginner's tutorial for gathering, scarifying, stratifying, and finally germinating Eastern Red Cedar Seed.  With actual results!</dcterms:abstract>
+        <z:language>en-US</z:language>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://growitbuildit.com/eastern-red-cedar-seed-germination/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 16:14:35</dcterms:dateSubmitted>
+    </bib:Document>
+    <bib:Memo rdf:about="#item_157">
+        <rdf:value>&lt;div data-schema-version=&quot;9&quot;&gt;&lt;p&gt;&lt;img alt=&quot;&quot; data-attachment-key=&quot;GY5UMQ83&quot; width=&quot;695&quot; height=&quot;80&quot;&gt;&lt;/p&gt;
+&lt;/div&gt;</rdf:value>
+    </bib:Memo>
+    <z:Attachment rdf:about="#item_151">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/151/eastern-red-cedar-seed-germination.html"/>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://growitbuildit.com/eastern-red-cedar-seed-germination/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 16:14:40</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Document rdf:about="https://juniper.oregonstate.edu/ercbib/annotated-bibliography-eastern-redcedar-single-page#Nursery">
+        <z:itemType>webpage</z:itemType>
+        <dcterms:isPartOf>
+           <z:Website></z:Website>
+        </dcterms:isPartOf>
+        <link:link rdf:resource="#item_153"/>
+        <dc:title>An Annotated Bibliography of Eastern Redcedar (single page) | The Western Juniper Commercialization Project</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://juniper.oregonstate.edu/ercbib/annotated-bibliography-eastern-redcedar-single-page#Nursery</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 16:27:39</dcterms:dateSubmitted>
+    </bib:Document>
+    <z:Attachment rdf:about="#item_153">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/153/annotated-bibliography-eastern-redcedar-single-page.html"/>
+        <dc:title>An Annotated Bibliography of Eastern Redcedar (single page) | The Western Juniper Commercialization Project</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://juniper.oregonstate.edu/ercbib/annotated-bibliography-eastern-redcedar-single-page#Nursery</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 16:27:51</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Document rdf:about="https://therike.com/blogs/seasonal-seeds/the-complete-manual-for-raising-eastern-red-cedar-from-seeds">
+        <z:itemType>webpage</z:itemType>
+        <dcterms:isPartOf>
+           <z:Website><dc:title>The Rike</dc:title></z:Website>
+        </dcterms:isPartOf>
+        <link:link rdf:resource="#item_160"/>
+        <dc:title>The Complete Manual for Raising Eastern Red Cedar from Seeds</dc:title>
+        <dcterms:abstract>The Complete Manual for Raising Eastern Red Cedar from Seeds.
+Eastern red cedar or Juniperus virginiana is a resilient evergreen tree that is native to North America.
+The thick foliage and fragrant wood of this tree make it a popular choice for landscapers and gardeners. Eastern Red Cedar can be grown from seed with a rewarding and fulfilling experience.
+In this extensive guide Ill provide step-by-step instructions advice to help you succeed and my own experience growing Eastern Red Cedar from seeds. Red Cedar known to the East.
+The Cupressaceae family of cypresses includes Eastern Red Cedar. It thrives in a variety of soil types and conditions and is hardy enough to grow in many types of landscapes.
+Its dark green to blue-green foliage and tiny berry-like cones with a conical shape set this tree apart. My Personal Experiences with Eastern Red Cedar. It has taken persistence and dedication to raise Eastern Red Cedar from seed.
+
+From selecting the best seeds to nurturing young seedlings every step of the process has been instructive. This is an in-depth account of my experience and the steps I took to cultivate Eastern Red Cedar successfully. Making the Right Seed Choice. Choosing premium seeds is the first step towards growing Eastern Red Cedar trees that are healthy.
+My seeds were purchased from a reputable native plant nursery. Fresh seeds which are typically harvested in late autumn from mature trees have the highest rates of germination. Collecting the Seeds.
+To break dormancy and encourage germination Eastern Red Cedar seeds require stratification a form of cold treatment. I prepared my seeds as follows:. Cleaning the Seeds: I started by cleaning the seeds to remove any pulp or debris. This step inhibits the growth of mold when stratification is taking place. Using a sealed plastic bag with a moist medium (sand or peat moss) I placed the cleaned seeds for cold stratification. The bag was refrigerated at 35 to 40°F (1-4°C) for approximately 60 to 90 days. This simulates the cold natural habitat that the seeds would experience in the wild. The Germination Process.
+After the stratification period it was time to plant the seeds. I followed these steps to ensure that my Eastern Red Cedar seeds germinated. To prepare the soil I utilized a potting mix that has a high organic matter content and drains well. This mixture was poured into seed trays to create an environment that was conducive to seed germination.
+Sowing the Seeds: I buried the seeds in the ready-made trays covering them just a quarter of an inch deep with soil. The trays were kept in a warm sunny area with a consistent temperature of roughly 70–75°F (21–24°C).
+Maintaining a consistently damp but not soggy soil is crucial for effective watering. I regularly misted the soil with a spray bottle to keep it damp but well-drained. It is time to transplant the seedlings.
+It was necessary to transplant the seedlings into larger pots or directly into the garden once the seeds had sprouted and a few sets of true leaves had emerged on the seedlings.
+I handled this phase as follows:. When choosing a location keep in mind that Eastern Red Cedars prefer full sun and well-drained soil. When I selected a location in my garden that satisfied these criteria I made sure there was no competing vegetation there. Transplanting: I carefully removed the seedlings from the trays handling them by their leaves so as not to damage their delicate stems and roots.
+Planting the seedlings at the same depth as they were in the trays allowed them to establish more quickly. Mulching and Watering: I watered the transplanted seedlings well to help the soil settle around their roots.
+To help keep moisture in and weeds out mulch was spread around the base. Long-Term Maintenance. Regular maintenance is necessary for Eastern Red Cedars to ensure healthy growth.
+I followed these steps to take care of my trees:. Watering: During the first year especially during the dry spells I made sure to give the trees a thorough soak once a week. Even though well-established trees can resist droughts they occasionally need intensive irrigation. Mulching: Maintaining a layer of mulch around the base of trees helped to control soil moisture content and temperature. Pruning: Not much is needed for Eastern Red Cedar.
+I focused on removing any dead or broken branches and maintaining the branches in the desired shape. Savoring the Benefits. Growing Eastern Red Cedar has numerous benefits for its practicality and aesthetic appeal. The dense foliage offers excellent privacy screening and windbreaks and the aromatic wood is useful for a variety of crafts and natural pest repellents.
+Penetrate Red Cedar from the East Further. Historical Context and Cultural Significance. An extremely important historical and cultural resource is the eastern red cedar. The timber was utilized by Native Americans for construction and tool-making and different parts of the tree were used for medical purposes.
+The significance of trees goes beyond their use as common garden plants as shown by the fact that they are mentioned in traditions and folklore. Botanys attributes. Knowing the botanical characteristics of Eastern Red Cedar will help you identify it and enjoy it more.
+The tree grows large typically reaching 40–50 feet in height and 8–15 feet in spread. The scale-like leaves that are firmly adhered to the branches give the appearance that it is dense and lush. Environmental Advantages.
+
+Eastern Red Cedar has a wide range of beneficial ecological impacts. It offers habitat to a wide range of animals including birds and small mammals. The trees berries provide food for birds and among its dense foliage they can find cover and nesting spots. Practical Utilizations.
+The longevity and resistance to decay of wood made from Eastern Red Cedar makes it extremely valuable. Its natural moth-repelling properties make it a popular material for furniture fence posts and even cedar chests. The woods essential oil is extracted and used in aromatherapy in addition to its inherent ability to repel insects.
+Eastern Red Cedar: A Comprehensive Guide. Soil Conditions. While it can grow in a variety of soil types eastern red cedars like soils that drain well and have a pH of 6 to 7.
+This is how to prepare the soil:. Before planting I measured the pH of the soil using a simple test kit. This allowed me to determine whether any adjustments were necessary. To improve drainage I amended the soil with sand and organic matter. This improved drainage and replenished the soil with essential nutrients.
+Techniques for Establishing. For Eastern Red Cedars to grow healthily planting techniques must be followed. I set my trees in the following manner:. Digging the Hole: I dug a hole that was twice as big as the root ball and twice as deep. This provided the roots with enough space to grow and spread out.
+Tree Setting: Before inserting the tree into the hole I checked to make sure its root collar was level. This will help prevent root rot and other issues. Watering and Backfilling: Before planting the tree in the hole I carefully compacted the earth to remove any air pockets.
+After receiving an abundance of water the soil surrounding the trees roots became more settled. Watering Schedule. Appropriate watering is essential particularly for young plants. I followed the watering schedule listed below:
+The tree was first watered deeply by me to ensure that its roots were properly hydrated shortly after planting. Watering: During the trees first growing season I watered it once a week. In dry spells I increased the frequency to twice a week.
+Trees that have reached maturity: After they reach maturity Eastern Red Cedars require less regular irrigation. I watered my mature trees during long dry spells to make sure they received enough moisture to stay healthy. becoming pregnant.
+Eastern Red Cedars dont usually require fertilization though they can benefit from it if given the correct nutrients. Fertilizers: I added compost and well-rotted manure to the soil to improve it naturally.
+Balanced Fertilizers: In the early spring I sprayed a slow-release balanced fertilizer to promote new growth. Upkeep and Reduction. Pruning Techniques. Pruning helps to maintain the health and form of eastern red cedars.
+The following is how I go about pruning. Time: In late winter or early spring I pruned my trees before new growth started. Instruments: Using clean sharp pruning shears I trim away any dead broken or unhealthy branches.
+Shaping: In order to maintain the trees natural shape I carefully pruned it paying close attention to areas where the growth was overly dense. Pest and Illness Management. Although Eastern Red Cedar typically resists pests its important to be aware of any potential issues.
+Common Pests: The most common pests found are bagworms and spider mites. Regular checks allowed me to identify any infestations early on.
+Using natural remedies like neem oil and insecticidal soap I was able to manage pests without causing harm to the environment. Techniques for Propagation. seeds being propagated. The process of growing Eastern Red Cedar from seeds is fulfilling. This is a thorough manual for multiplying seeds:
+Collection: I collected seeds from fully developed cones in the fall. When I was ready to stratify I cleaned the seeds and stored them somewhere cool and dry.
+Stratification: During the stratification process seeds are cooled for 60 to 90 days to break dormancy as previously mentioned. After stratification I place the seeds in a potting mix that drains well and place them in a warm sunny area for germination. The process of propagation by vegetation.
+Cuttings are used in vegetative propagation to grow new plants. I propagated Eastern Red Cedar using cuttings in the following way:. Choosing Cuttings: In the late summer I picked healthy 6–8-inch-long semi-hardwood cuttings.
+The growth that has partially matured this season is used to harvest semi-hardwood cuttings. Getting the Cuttings Ready: I removed the cuttings lower leaves leaving a few on top. The cuttings were then submerged in a solution containing rooting hormones to encourage the growth of roots.
+To plant the cuttings I put them in a well-draining mixture of sand and peat moss. The cuttings were maintained in a greenhouse with consistent humidity and some light. Updating Cuttings: Its critical to maintain a consistently moist but not swampy soil. The cuttings started to grow roots after a few weeks. I moved the newly planted plants into bigger pots once their roots had taken hold. Care and upkeep over the long run. Time of Year Maintenance.
+Various tasks are involved in caring for Eastern Red Cedar depending on the season. Spring is the best time to fertilize and prune as needed. I also made any necessary adjustments to my watering schedule after looking for new growth. Summer: I made sure my trees had enough water during the sweltering summer months. Mulching kept the soil cool and helped preserve moisture.
+Autumn: To protect my trees roots from freezing temperatures I covered the base of each tree with a layer of mulch in the fall before they went into winter. Winter: Eastern Red Cedar can tolerate low temperatures because it is a hardy wood. Nonetheless I gave the young trees extra protection by covering them with burlap to avoid winter burn in areas with harsh winters.
+Frequently Asked Questions and Their Answers.
+Eastern Red Cedar may experience some problems even with the best care.
+These are typical issues and my solutions for them:. Cedar Apple Rust: The tree may develop orange gelatinous galls as a result of this fungus. In order to deal with this I cut off the afflicted branches and took preventative action by applying a fungicide.
+Bagworms: These pests weave tiny bags from plant fibers and silk which they affix to branches. Early in the winter before the larvae emerged I manually removed the bags. Rotting roots can be caused by either excessive watering or inadequate drainage. This problem was avoided by making sure that the soil drained properly and by avoiding wet conditions.
+The advantages of Eastern Red Cedar. Ecological Advantages. Several ecological advantages are offered by eastern red cedar. The thick undergrowth provides small mammals and birds with great cover and places to build their nests.
+For many bird species the berries are an important source of food.
+Erosion Control: Eastern Red Cedar is a great option for areas that are prone to soil loss because of its extensive root system which helps stabilize soil and prevent erosion. Applicable Applications.
+There are numerous useful applications for the wood and foliage of Eastern Red Cedar. Wood: Due to its high decay resistance aromatic wood is highly prized.
+Taking advantage of its inherent moth-repelling qualities it is frequently used to make furniture fence posts and cedar chests.
+Essential oils: Because of its natural insect repellent properties and calming effects the essential oil extracted from the wood is used in aromatherapy.
+Delusions and Illusions. It is important to dispel the following myths and misconceptions regarding Eastern Red Cedar:
+Myth: Invasive species of Eastern Red Cedar. Fact: Although it spreads readily in managed landscapes it can be kept from becoming invasive with good care and management.
+Myth: Growing Eastern Red Cedar from seeds is challenging. Fact: Growing Eastern Red Cedar from seed can be rewarding and manageable if you follow the right methods. Introspection and Concluding Remarks.
+My relationship to nature has become stronger as a result of my enriching experience of growing Eastern Red Cedar. I have learned patience and respect for nature at every turn from choosing seeds to taking care of mature trees.
+With this guide I hope to have prepared and inspired you to start growing Eastern Red Cedar on your own. Useful Suggestions. Here are some more suggestions based on my experiences:
+Tree-growing from seeds requires patience and time. Maintain consistency and patience in your daily routine. Spend some time observing your trees in order to learn from them.
+The requirements of every tree may differ based on its surroundings. Gardening is about the journey as much as the outcome so enjoy the process. Appreciate every phase of your development and growth.
+Frequently Asked Questions. Ive received the following frequently asked questions concerning growing Eastern Red Cedar:
+Whats the duration needed for the germination of Eastern Red Cedar seeds? In general germination occurs between 30 and 60 days following stratification.
+Can poor soil conditions allow Eastern Red Cedar to grow?
+Answer: While Eastern Red Cedar can grow in a variety of soil types it prefers rich well-draining soil.
+Is Eastern Red Cedar immune to diseases and pests?
+Answer: Although comparatively resistant it can be vulnerable to certain diseases and pests like cedar apple rust and bagworms. Interacting with the Gardening Community.
+Your understanding and pleasure of growing Eastern Red Cedar can be improved by exchanging experiences and picking up tips from other gardeners.
+Participate in community gardens go to local horticultural events and join gardening forums to share advice and anecdotes.
+In summary. Growing Eastern Red Cedar from seed has been an exciting and enlightening experience. This extensive manual which is based on my own experiences attempts to provide you the skills and assurance you need to plant and take care of this amazing tree. Eastern Red Cedars are beautiful and beneficial and you too can reap their benefits in your own garden with a little perseverance and hard work.</dcterms:abstract>
+        <dc:date>2024-07-02</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://therike.com/blogs/seasonal-seeds/the-complete-manual-for-raising-eastern-red-cedar-from-seeds</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 16:40:53</dcterms:dateSubmitted>
+    </bib:Document>
+    <z:Attachment rdf:about="#item_160">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/160/the-complete-manual-for-raising-eastern-red-cedar-from-seeds.html"/>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://therike.com/blogs/seasonal-seeds/the-complete-manual-for-raising-eastern-red-cedar-from-seeds</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 16:41:02</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11015829/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2167-8359"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Jabbour</foaf:surname>
+                        <foaf:givenName>Alae Ahmad</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Alzahrani</foaf:surname>
+                        <foaf:givenName>Abdulaziz</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dcterms:isReferencedBy rdf:resource="#item_164"/>
+        <link:link rdf:resource="#item_163"/>
+        <link:link rdf:resource="#item_162"/>
+        <dc:title>The impact of chemical and hormonal treatments to improve seed germination and seedling growth of Juniperus procera Hochst. ex Endi</dc:title>
+        <dcterms:abstract>Purpose
+Juniper (Juniperus procera) is a common forest tree species in Saudi Arabia. The decline in many populations of J. procera in Saudi Arabia is mainly due to seed dormancy and loss of natural regeneration. This study assessed the effects of chemical and hormonal treatments on seed germination and seedling growth in juniper plants.
+
+Methods
+The seeds were subjected to either chemical scarification with 90% sulfuric acid and 20% acetic acid for 6 min or hormonal treatment by seed soaking in two concentrations (50 and 100 ppm) of three growth regulators, namely, indole acetic acid (IAA), gibberellins (GA3), and kinetin, for 72 h. A control group without any seed treatment was also prepared. The experiments were performed in an incubator maintained at room temperature and under a light and dark period of 12 h for 6 w. The germinated seeds for each treatment were counted and removed from the dishes. The selected germinated seeds from different treatments were planted in a greenhouse and irrigated with tap water for another 6 weeks. The hormone-treated seedlings were sprayed with their corresponding hormone concentrations 1 w after planting.
+
+Results
+The highest percentage of seed germination was significantly recorded after seed soaking in 50 ppm GA3, whereas treatment with IAA (100 ppm) resulted in the best seedling growth. Seedlings treated with the three phytohormones showed a significant increase in photosynthetic pigments, total soluble sugars, proteins, percentage of oil, IAA, GA3, and kinetin contents of juniper seedlings compared with the control value, whereas abscisic acid content was decreased compared with chemical treatments.
+
+Conclusion
+The investigated different treatments had an effective role in breaking seed dormancy and improving seedling growth of J. procera, which is facing a notable decline in its population worldwide. Moreover, such an effect was more pronounced in the three phytohormones that succeeded in breaking dormancy and growth of the Juniperus plant than in the other treatments.</dcterms:abstract>
+        <dc:date>2024-4-10</dc:date>
+        <z:libraryCatalog>PubMed Central</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11015829/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 16:44:06</dcterms:dateSubmitted>
+        <dc:description>PMID: 38618572
+PMCID: PMC11015829</dc:description>
+        <bib:pages>e17236</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2167-8359">
+        <prism:volume>12</prism:volume>
+        <dc:title>PeerJ</dc:title>
+        <dc:identifier>DOI 10.7717/peerj.17236</dc:identifier>
+        <dcterms:alternative>PeerJ</dcterms:alternative>
+        <dc:identifier>ISSN 2167-8359</dc:identifier>
+    </bib:Journal>
+    <bib:Memo rdf:about="#item_164">
+        <rdf:value>&lt;div data-schema-version=&quot;9&quot;&gt;&lt;p&gt;Utilized growth hormones&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;max germination rate was 40% with 50 ppm GA3&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+30% gr using 100 ppm GA3 and 50 ppm kinetin
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;“The highest percentage of germination recorded with GA&lt;sub&gt;3&lt;/sub&gt; treatments might be attributed to GA&lt;sub&gt;3&lt;/sub&gt; acting on the embryo and induced the synthesis of hydrolytic enzymes involved in seed germination especially &lt;em&gt;α&lt;/em&gt;-amylase and protease, which consequently hydrolyzed seed storage substance reserves such as insoluble sugar and proteins into simple mobilizing soluble sugar and proteins, which are consumed for embryo growth and consequently enriched germination and expansion processes”&lt;/p&gt;
+&lt;/div&gt;</rdf:value>
+    </bib:Memo>
+    <z:Attachment rdf:about="#item_163">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/163/Jabbour and Alzahrani - 2024 - The impact of chemical and hormonal treatments to improve seed germination and seedling growth of Ju.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://peerj.com/articles/17236.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 16:44:14</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_162">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed Central Link</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11015829/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 16:44:07</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Memo rdf:about="#item_165">
+        <z:itemType>note</z:itemType>
+        <rdf:value>&lt;div data-schema-version=&quot;9&quot;&gt;&lt;p&gt;Size &amp;amp; Density&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+A few studies separated seeds by size/weight. The RMRS and continued study (Barbour &amp;amp; Car…) concluded that weight more directly correlated to viability, not germination. 
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;“A key advantage to separating seed by size or density is that it is relatively simple and&lt;/p&gt;
+&lt;p&gt;straightforward. Laboratories which specialize in seed testing or seed quality improvement&lt;/p&gt;
+&lt;p&gt;use specialized equipment such as density tables and air separators. However, in our current&lt;/p&gt;
+&lt;p&gt;research we have found that Juniperus seed can be separated into various size classes using&lt;/p&gt;
+&lt;p&gt;standard soil sieves. We have also found that Juniperus seed can be divided into density&lt;/p&gt;
+&lt;p&gt;classes by floating in sucrose solutions of varying specific gravities. Presently, we are&lt;/p&gt;
+&lt;p&gt;conducting trials to correlate germination rates with seed size and density for several seed lots&lt;/p&gt;
+&lt;p&gt;of eastern redcedar and Rocky Mountain juniper from Great Plains nurseries.” (Propagation of Juniperus: Challenges to Propagation and Opportunities for&lt;/p&gt;
+&lt;p&gt;Improvement)&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+IDS separation may be beneficial ?
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;</rdf:value>
+    </bib:Memo>
+    <rdf:Description rdf:about="#item_166">
+        <z:itemType>document</z:itemType>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Scott A. Lee 1 , Bert M. Cregg2, and Clark Fleege</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_167"/>
+        <dc:title>Propagation of Juniperus: Challenges to Propagation and Opportunities for Improvement</dc:title>
+        <dcterms:abstract>-Production of Juniperus in forest and conservation nurseries is often limited due to
+poor or erratic seed germination. Poor seed germination of Juniperus may be due to several
+factors, including a high proportion of dead, unfilled, or immature seed, seed-coat dormancy
+and embryo dormancy. The germination rate of seed sown may be increased through seed
+quality testing and treating seed to overcome dormancy. We discuss methods to separate
+seed, and improve seed quality and pre-treatment techniques to overcome dormancy.</dcterms:abstract>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_167">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/167/_.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_175">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <link:link rdf:resource="#item_174"/>
+        <dc:title>CupressaceaeCCypress family</dc:title>
+        <z:language>en</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_174">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/174/CupressaceaeCCypress family.pdf"/>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.fs.usda.gov/nsl/Wpsm/Juniperus.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 17:10:56</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.ipef.br/publicacoes/scientia/v53_2025/2318-1222-scifor-53-e4055.pdf">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2318-1222,%201413-9324"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hamli</foaf:surname>
+                        <foaf:givenName>Sofia</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kadi</foaf:surname>
+                        <foaf:givenName>Kenza</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hamel</foaf:surname>
+                        <foaf:givenName>Nassira</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lekmine</foaf:surname>
+                        <foaf:givenName>Sabrina</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Addad</foaf:surname>
+                        <foaf:givenName>Dalila</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dib</foaf:surname>
+                        <foaf:givenName>Dounia</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Boukeria</foaf:surname>
+                        <foaf:givenName>Sabah</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zeraib</foaf:surname>
+                        <foaf:givenName>Azzedine</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gueboudji</foaf:surname>
+                        <foaf:givenName>Zakia</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mekersi</foaf:surname>
+                        <foaf:givenName>Nawal</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_181"/>
+        <dc:title>Germination and dormancy breaking in the endemic juniper (Juniperus thurifera L.) of Algeria: an evaluation of acceleration techniques</dc:title>
+        <dcterms:abstract>Juniper forests (JuniperusthuriferaL.) are among the most valuable forest ecosystems in the mountains of Algeria. Numerous studies have focused on enhancing the germination capacity of juniper seeds. This particular study aimed at breaking the seed dormancy by employing pretreatment methods involving sulphuric acid and gibberellic acid (AG3). To distinguish viable seeds from non-viable ones, the seeds were submerged in sucrose solutions with increasing concentrations (0%. 20%. 40%. and 60%) and subjected to cold treatments at 4 °C for a period of 2 years. Additionally, two pre-treatments were conducted: the first involved immersing the seeds in concentrated sulphuric acid for 15 minutes, while the second pre-treatment utilized AG3 at various concentrations (100 ppm, 400 ppm, and 1000 ppm) for 24 and 48 hours. The results demonstrated the possibility of breaking seed dormancy and achieving germination, which varied significantly based on the pretreatments, seed fractions, cold treatment, and their interactions. The highest germination percentage (83.33%) was observed when applying the gibberellic acid pretreatment (400 ppm for 48hours) to the seeds of the heavy fraction previously stored in cold conditions. Overall, this research opens up new possibilities for effectively managing and protecting juniper forests, contributing to their long-term sustainability and conservation efforts.</dcterms:abstract>
+        <dc:date>2025-05-08</dc:date>
+        <z:language>en</z:language>
+        <z:shortTitle>Germination and dormancy breaking in the endemic juniper (Juniperus thurifera L.) of Algeria</z:shortTitle>
+        <z:libraryCatalog>Crossref</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.ipef.br/publicacoes/scientia/v53_2025/2318-1222-scifor-53-e4055.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 17:24:19</dcterms:dateSubmitted>
+        <dc:description>Publisher: Instituto de Pesquisa e Estudos Florestais (IPEF)</dc:description>
+        <bib:pages>1-8</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2318-1222,%201413-9324">
+        <prism:volume>53</prism:volume>
+        <dc:title>Scientia Forestalis</dc:title>
+        <dc:identifier>DOI 10.18671/scifor.v53.01</dc:identifier>
+        <dcterms:alternative>Sci. For.</dcterms:alternative>
+        <dc:identifier>ISSN 2318-1222, 1413-9324</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_181">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/181/Hamli et al. - 2025 - Germination and dormancy breaking in the endemic juniper (Juniperus thurifera L.) of Algeria an eva.pdf"/>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.ipef.br/publicacoes/scientia/v53_2025/2318-1222-scifor-53-e4055.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 17:23:56</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Document rdf:about="#item_183">
+        <z:itemType>webpage</z:itemType>
+        <dcterms:isPartOf>
+           <z:Website></z:Website>
+        </dcterms:isPartOf>
+        <link:link rdf:resource="#item_184"/>
+        <dc:title>Germination and dormancy breaking in the endemic juniper (Juniperus thuriferaL.) of Algeria: an evaluation of acceleration techniques</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.ipef.br/publicacoes/scientia/v53_2025/2318-1222-scifor-53-e4055.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 17:37:46</dcterms:dateSubmitted>
+    </bib:Document>
+    <z:Attachment rdf:about="#item_184">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/184/2318-1222-scifor-53-e4055.pdf"/>
+        <dc:title>https://www.ipef.br/publicacoes/scientia/v53_2025/2318-1222-scifor-53-e4055.pdf</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.ipef.br/publicacoes/scientia/v53_2025/2318-1222-scifor-53-e4055.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-07-15 17:37:48</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Memo rdf:about="#item_186">
+        <z:itemType>note</z:itemType>
+        <rdf:value>&lt;div data-schema-version=&quot;9&quot;&gt;&lt;p&gt;Project Notes&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Seed Selection&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Separate viable seeds&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;sucrose gradient&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+potentially multiple “fractions”
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+IDS?
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Treatment Types&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Acids&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+Citric 
+&lt;/li&gt;
+&lt;li&gt;
+Sulfuric
+&lt;/li&gt;
+&lt;li&gt;
+Gibberellic
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Water Soak&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+Hot water
+&lt;/li&gt;
+&lt;li&gt;
+prolonged room temp
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Physical Scarification&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+Sand paper
+&lt;/li&gt;
+&lt;li&gt;
+rock tumbler 
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+Moist-Warm Stratification
+&lt;/li&gt;
+&lt;li&gt;
+Moist-Cold Stratification
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;em&gt;Treatments should combine at least one scarification method with at least one stratification method&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Potential Combinations &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+Cold stratification 
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;</rdf:value>
+    </bib:Memo>
+    <bib:Memo rdf:about="#item_194">
+        <z:itemType>note</z:itemType>
+        <rdf:value>&lt;div data-schema-version=&quot;9&quot;&gt;&lt;p&gt;Make dextrose gradient??&lt;/p&gt;
+&lt;p&gt;0, 20, 40, 60, 80% (?)&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Use large(ish) containers/beakers to make solutions&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+may need to use hot plate to melt dextrose lol
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;rinse seeds after each section?&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+separate seeds per fraction + label
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;</rdf:value>
+    </bib:Memo>
+</rdf:RDF>
